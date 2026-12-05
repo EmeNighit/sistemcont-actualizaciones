@@ -1,9 +1,9 @@
 {
-  "Version": "1.7.1",
+  "Version": "1.8.0",
   "File": "SistemCont.exe",
-  "SHA256": "2d3bcb7e4a56d71d176a250bc41eb60012e7ed5e04ef0c28073a0534664e382e",
-  "Size": 8737280,
-  "Notes": "Recuperar la clave con un codigo firmado por el dueno; acceso desde el telefono",
+  "SHA256": "db3666fabad5de3234c5752e9015e507a4e0528c93f68d6138a7ef3c410929f3",
+  "Size": 8810496,
+  "Notes": "Clientes y fiao en una sola cuenta con la App Delivery",
   "Date": "2026-12-04",
-  "Sig": "HAtVG/ZZ62I6xecVvPBJdcK4FoOsR2nmj9rDdh9+jlfRx8gDSzyORYvbOyq1J1659oQUC5bjGRptVBdHvD0ZAA=="
+  "Sig": "LmAFpaoxk5y1RdtP746mKasuJrFMQypgFEZJNhYE77L5RaYMErguqSJrT3j6DcxbwYTf9zjOUujkcb3OI28gBQ=="
 }
