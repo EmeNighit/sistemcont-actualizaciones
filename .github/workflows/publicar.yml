@@ -1,0 +1,27 @@
+# Publica una versión nueva de SistemCont cuando se sube entrega/actualizacion.json.
+# El .exe ya viene firmado desde la PC (Firmar-SistemCont.exe); aquí solo se revisa
+# que el archivo sea el mismo que se firmó y se crea la versión (Release) con los dos archivos.
+name: Publicar version
+on:
+  push:
+    branches: [main]
+    paths: ['entrega/actualizacion.json']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar que el exe es el que se firmo
+        run: |
+          esperado=$(jq -r .SHA256 entrega/actualizacion.json)
+          real=$(sha256sum entrega/SistemCont.exe | cut -d' ' -f1)
+          test "$esperado" = "$real" || { echo "El SistemCont.exe no coincide con actualizacion.json"; exit 1; }
+      - name: Crear la version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .Version entrega/actualizacion.json)
+          N=$(jq -r .Notes entrega/actualizacion.json)
+          gh release create "v$V" entrega/SistemCont.exe entrega/actualizacion.json --title "SistemCont $V" --notes "$N" --latest
