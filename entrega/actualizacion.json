@@ -1,9 +1,9 @@
 {
-  "Version": "1.6.2",
+  "Version": "1.7.0",
   "File": "SistemCont.exe",
-  "SHA256": "ea07da6a889ad561f07e6c7607310f2cc3f2e7e89d90264e9d6eea6e17730e42",
-  "Size": 8684544,
-  "Notes": "Los productos de la App Delivery llegan en menos de un minuto; icono de SistemCont",
+  "SHA256": "53cd9280342172857a4d7b79e297fcd812087621807ddb9b7cb784ea45eb496a",
+  "Size": 8720896,
+  "Notes": "Acceso desde el telefono y otras PC sin instalar nada (Tailscale portatil en la memoria USB)",
   "Date": "2026-12-04",
-  "Sig": "GR0mpmER/LHhGQxVLS5nAt+MxzpF9ANRKZM9L5ZzNLc+kATphuTrToFSC7ItwKGBZZKYj4rKz9+vxjFtmeBvCw=="
+  "Sig": "2RTy01u2PK+0hb1u5E/jhEH63quDBIPDW2KVrud7LU+ow/7wlq0PzguY9itd3Rxjpp8vsbyNlwyRWi4kNBe/CQ=="
 }
