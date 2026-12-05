@@ -1,9 +1,9 @@
 {
-  "Version": "1.8.1",
+  "Version": "1.8.2",
   "File": "SistemCont.exe",
-  "SHA256": "107671905e076c0c1dab6907fbc35ac2cbeed4f75eff8abd94ed370aef479805",
-  "Size": 8814080,
-  "Notes": "Clientes y fiao con la App Delivery: los pedidos fiao entregados y los abonos llegan en 1 minuto (antes hasta 10).",
+  "SHA256": "261c7cb4b74fd16bfbea9a77d66caa9ed1e09d809b6f8166f8dfcacbbcb085a3",
+  "Size": 8817152,
+  "Notes": "Clientes y Cuentas por cobrar se actualizan solas. El fiao y los abonos de la App Delivery se revisan cada 30 segundos.",
   "Date": "2026-12-05",
-  "Sig": "oNYm569mKKG9NyrSlqi9JUd/k3kELJqA+Axh4RSmut/SG43C0vmE2udliFiZg2lClLf5uYj8t5AatAV6rwhsCg=="
+  "Sig": "xnSNDYp7lmYucjS/JOT/liGADCW5j92kkydimIJkgv37Yf7EJ5aIax5V+fIYT+k6izfz6SVEUIevXJFjY141AA=="
 }
