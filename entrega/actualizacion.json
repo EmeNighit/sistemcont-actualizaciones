@@ -1,9 +1,9 @@
 {
-  "Version": "1.8.0",
+  "Version": "1.8.1",
   "File": "SistemCont.exe",
-  "SHA256": "db3666fabad5de3234c5752e9015e507a4e0528c93f68d6138a7ef3c410929f3",
-  "Size": 8810496,
-  "Notes": "Clientes y fiao en una sola cuenta con la App Delivery",
-  "Date": "2026-12-04",
-  "Sig": "LmAFpaoxk5y1RdtP746mKasuJrFMQypgFEZJNhYE77L5RaYMErguqSJrT3j6DcxbwYTf9zjOUujkcb3OI28gBQ=="
+  "SHA256": "107671905e076c0c1dab6907fbc35ac2cbeed4f75eff8abd94ed370aef479805",
+  "Size": 8814080,
+  "Notes": "Clientes y fiao con la App Delivery: los pedidos fiao entregados y los abonos llegan en 1 minuto (antes hasta 10).",
+  "Date": "2026-12-05",
+  "Sig": "oNYm569mKKG9NyrSlqi9JUd/k3kELJqA+Axh4RSmut/SG43C0vmE2udliFiZg2lClLf5uYj8t5AatAV6rwhsCg=="
 }
