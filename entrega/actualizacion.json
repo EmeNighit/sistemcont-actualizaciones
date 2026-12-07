@@ -1,9 +1,9 @@
 {
-  "Version": "1.8.2",
+  "Version": "1.9.0",
   "File": "SistemCont.exe",
-  "SHA256": "261c7cb4b74fd16bfbea9a77d66caa9ed1e09d809b6f8166f8dfcacbbcb085a3",
-  "Size": 8817152,
-  "Notes": "Clientes y Cuentas por cobrar se actualizan solas. El fiao y los abonos de la App Delivery se revisan cada 30 segundos.",
-  "Date": "2026-12-05",
-  "Sig": "xnSNDYp7lmYucjS/JOT/liGADCW5j92kkydimIJkgv37Yf7EJ5aIax5V+fIYT+k6izfz6SVEUIevXJFjY141AA=="
+  "SHA256": "8a39190c672089c6462f27ea30909d544cea5237a40863c79c5bc6124244ee43",
+  "Size": 8867840,
+  "Notes": "Copia de consulta: otra PC puede tener una copia de los datos del super para verlos aunque la PC del super este apagada.",
+  "Date": "2026-12-07",
+  "Sig": "cr0ZO+AzJdqSKbvfCqEp0nf290WDusJFvDDD4l/aufjZvfGqlCLqYJ7wvWXlWS1tMhZK58Rp9C/1HUufnTVLBQ=="
 }
