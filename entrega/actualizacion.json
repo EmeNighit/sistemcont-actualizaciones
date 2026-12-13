@@ -1,9 +1,9 @@
 {
-  "Version": "1.9.0",
+  "Version": "1.9.1",
   "File": "SistemCont.exe",
-  "SHA256": "8a39190c672089c6462f27ea30909d544cea5237a40863c79c5bc6124244ee43",
-  "Size": 8867840,
-  "Notes": "Copia de consulta: otra PC puede tener una copia de los datos del super para verlos aunque la PC del super este apagada.",
-  "Date": "2026-12-07",
-  "Sig": "cr0ZO+AzJdqSKbvfCqEp0nf290WDusJFvDDD4l/aufjZvfGqlCLqYJ7wvWXlWS1tMhZK58Rp9C/1HUufnTVLBQ=="
+  "SHA256": "0fafaff0f23fe5fd06b6db0e32f9611154de571b84c9c523024a08f26199459c",
+  "Size": 8868352,
+  "Notes": "",
+  "Date": "2026-12-13",
+  "Sig": "vRj5/zMRcwxlGkSFa5D45Gd9i3jkz4gDVKn1192cm9SnOhrwGDJ0LsqXqbUwVtb1LndZl8uFNLjhHV6Tg6/uBA=="
 }
