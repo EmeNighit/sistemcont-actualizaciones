@@ -1,9 +1,9 @@
 {
-  "Version": "1.9.1",
+  "Version": "1.25.0",
   "File": "SistemCont.exe",
-  "SHA256": "0fafaff0f23fe5fd06b6db0e32f9611154de571b84c9c523024a08f26199459c",
-  "Size": 8868352,
-  "Notes": "",
-  "Date": "2026-12-13",
-  "Sig": "vRj5/zMRcwxlGkSFa5D45Gd9i3jkz4gDVKn1192cm9SnOhrwGDJ0LsqXqbUwVtb1LndZl8uFNLjhHV6Tg6/uBA=="
+  "SHA256": "600d970876239022716ee0a189d372f06d92b6a9bf4ccb7d98ef5874aed8ae7e",
+  "Size": 11170304,
+  "Notes": "Fotos en dos tamaños con la App Delivery: la caja se queda siempre con la foto original.",
+  "Date": "2026-12-27",
+  "Sig": "ALDztzGQLfrrxEQy+CX+NICf8TYRrSAksOQtupcidw/aDcVQkG1nQd7o2c56CpirCVKy4n5QcPoyEm/KDD+JBw=="
 }
